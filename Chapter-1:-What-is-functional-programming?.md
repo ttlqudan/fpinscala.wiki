@@ -15,6 +15,7 @@
 -> creditcard와 직접 연결해서 확인? 
 
 + version2
+    
  def buyCoffee( cc : CreditCard, p : Payments ) : Coffee = {
    val cup = new Coffee()
    p.charge(cc, cup.price)
