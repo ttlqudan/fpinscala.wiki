@@ -7,6 +7,7 @@
 부수 효과 있는 프로그램 :  
 
 + version1
+
  def buyCoffee( cc : CreditCard ) : Coffee = {
    val cup = new Coffee()
    cc.charge(cup.price)
@@ -24,6 +25,7 @@
 -> p에서 하는 일만 따로 mock으로 한다면 그나마 나아짐 (하지만 여러 커피를 주문한다면 재사용도 사라지고, 청구도 여러번 됨)
 
 + version 3 (부수효과 제거)
+
 그렇다면 어떻게 해야할까? 한 함수에는 하나의 일만 처리하도록.. 
 busCoffe에서는 신용카드를 받고 커피만 만들고 청구를 돌려준다. (청구는 여러건을 모아서 한번에 처리)
 => payment 에 대해 알 필요도 없음.
