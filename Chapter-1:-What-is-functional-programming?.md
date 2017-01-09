@@ -17,11 +17,11 @@
 
 + version2
     
- def buyCoffee( cc : CreditCard, p : Payments ) : Coffee = {
-   val cup = new Coffee()
-   p.charge(cc, cup.price)
-   cup
- }
+ def buyCoffee( cc : CreditCard, p : Payments ) : Coffee = {  
+   val cup = new Coffee()  
+   p.charge(cc, cup.price)  
+   cup  
+ }  
 -> p에서 하는 일만 따로 mock으로 한다면 그나마 나아짐 (하지만 여러 커피를 주문한다면 재사용도 사라지고, 청구도 여러번 됨)
 
 + version 3 (부수효과 제거)
