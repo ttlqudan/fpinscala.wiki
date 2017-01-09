@@ -8,11 +8,11 @@
 
 + version1
 
- def buyCoffee( cc : CreditCard ) : Coffee = {
-   val cup = new Coffee()
-   cc.charge(cup.price)
-   cup
- }
+ def buyCoffee( cc : CreditCard ) : Coffee = {  
+   val cup = new Coffee()  
+   cc.charge(cup.price)  
+   cup  
+ }  
 -> creditcard와 직접 연결해서 확인? 
 
 + version2
@@ -27,12 +27,14 @@
 + version 3 (부수효과 제거)
 
 그렇다면 어떻게 해야할까? 한 함수에는 하나의 일만 처리하도록.. 
+
+ def buyCoffee( cc : CreditCard) : (Coffee, Charge) = {  
+   val cup = new Coffee()  
+   (cup, Charge(cc, cup.price))  
+ }  
+
 busCoffe에서는 신용카드를 받고 커피만 만들고 청구를 돌려준다. (청구는 여러건을 모아서 한번에 처리)
 => payment 에 대해 알 필요도 없음.
- def buyCoffee( cc : CreditCard) : (Coffee, Charge) = {
-   val cup = new Coffee()
-   (cup, Charge(cc, cup.price))
- } 
 
 관찰되지 않도록? 코드의 구조를 짜기 (추후)
 
