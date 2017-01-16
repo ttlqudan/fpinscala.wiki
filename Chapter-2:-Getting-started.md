@@ -1,6 +1,6 @@
-꼬리재귀
+꼬리재귀: 값을 그대로 돌려줘야 함. (@annotation.tailrec)
 
-고차함수: 다른 함수를 인자로 받는 함수, 계산 결과로 다른 함수를 돌려줄 수 있음
+고차함수 (HOF, high order function): 다른 함수를 인자로 받는 함수, 계산 결과로 다른 함수를 돌려줄 수 있음
 
 object : singletone
 
@@ -12,3 +12,4 @@ REPL(read-evaluate-print loop)
 
 스칼라의 모든값은 객체 (java와 달리 primitive가 아닌 Int 객체)
 
+연산자는 모두 메서드 (예: 2 + 1 은 2.+(1) 과 같다.)
