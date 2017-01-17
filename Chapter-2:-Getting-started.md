@@ -4,6 +4,8 @@
 
 일급함수 (first-class)
 
+일급객체 :https://ko.wikipedia.org/wiki/%EC%9D%BC%EA%B8%89_%EA%B0%9D%EC%B2%B4
+
 부분함수 : 정의역에 모든 값이 아닌 부분만 적용되는 함수 (그 타입이 취할 수 있는 모든 값 중 일부만 정의한 함수)
 
 부분적용함수 : 커링처럼 함수 일부값만 적용~
@@ -19,3 +21,7 @@ REPL(read-evaluate-print loop)
 스칼라의 모든값은 객체 (java와 달리 primitive가 아닌 Int 객체)
 
 연산자는 모두 메서드 (예: 2 + 1 은 2.+(1) 과 같다.)
+
+
+
+def vs val : http://stackoverflow.com/questions/18887264/what-is-the-difference-between-def-and-val-to-define-a-function
