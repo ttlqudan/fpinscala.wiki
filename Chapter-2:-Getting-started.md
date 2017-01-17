@@ -2,6 +2,8 @@
 
 고차함수 (HOF, high order function): 다른 함수를 인자로 받는 함수, 계산 결과로 다른 함수를 돌려줄 수 있음
 
+일급함수 (first-class)
+
 object : singletone
 
 메서드에서 등호 왼쪽을 좌변 (서명,signature) , 오른쪽을 우변 (정의,definition)
