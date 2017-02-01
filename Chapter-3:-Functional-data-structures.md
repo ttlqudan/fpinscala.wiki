@@ -1,5 +1,9 @@
 함수적 자료구조
 
+대수적 데이터타입: List, Tree, Point 등.. 스칼라의 대부분 자료 구조는 대수적 데이터 타입임.
+
+(정의도 그렇고 사용 시 recursive 하게 처리할 수 있음)
+
 abstract class / trait
 
 공변 반공변 무공변 ?? +A .. 
