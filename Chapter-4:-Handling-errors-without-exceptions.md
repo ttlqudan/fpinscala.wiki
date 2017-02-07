@@ -17,4 +17,5 @@ map vs flatmap ??
 flat 한다는 것은 .. list<list<K>> 에서 List<K> 만든것 처럼 Option<Option<k>> 를 Option<K> 로 하나 벗겨내는것  
 
 
-parameter 에 => 를 넣음으로써 사용할때까지 평가하지 않는다.
+parameter 에 => 를 넣음으로써 사용할때까지 평가하지 않는다.  
+예:) orElse 나 getOrElse 에서 None 일때만.. 실제 사용할때만 사용하도록..
