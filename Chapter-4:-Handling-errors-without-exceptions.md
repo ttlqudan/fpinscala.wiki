@@ -18,6 +18,11 @@ flat 한다는 것은 .. list<list<K>> 에서 List<K> 만든것 처럼 Option<Op
 flatmap은 한단계라도 취소 시 모든 과정이 취소  
 map 이나 flatmap 은 값을 감싸고 있는데, 그 감싼 타입을 A -> B 로 전환하는 것
 
+flatmap flatmap flatmap... map -> flatmap 은 some도 none 이 될수도 있으니까.. 맨 처음 수가 성공해도 뒤에서 실패 시 none  
+그래서 마지막에만 map 을 사용함
+
+
+
 parameter 에 => 를 넣음으로써 사용할때까지 평가하지 않는다.  
 예:) orElse 나 getOrElse 에서 None 일때만.. 실제 사용할때만 사용하도록..
 
