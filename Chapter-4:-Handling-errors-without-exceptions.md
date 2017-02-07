@@ -14,4 +14,7 @@ Option 그냥 실패가 발생
 Either 실패의 원인을 추적하고 싶은 경우, 두 경우 모두 값을 가짐, 둘 중하나의 값을 대표함. 두 형식의 분리합집합
 
 map vs flatmap ??  
-flat 한다는 것은 .. list<list<K>> 에서 List<K> 만든것 처럼 Option<Option<k>> 를 Option<K> 로 하나 벗겨내는것
+flat 한다는 것은 .. list<list<K>> 에서 List<K> 만든것 처럼 Option<Option<k>> 를 Option<K> 로 하나 벗겨내는것  
+
+
+parameter 에 => 를 넣음으로써 사용할때까지 평가하지 않는다.
