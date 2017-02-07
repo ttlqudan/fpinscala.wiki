@@ -15,6 +15,7 @@ Either 실패의 원인을 추적하고 싶은 경우, 두 경우 모두 값을 
 
 map vs flatmap ??  
 flat 한다는 것은 .. list<list<K>> 에서 List<K> 만든것 처럼 Option<Option<k>> 를 Option<K> 로 하나 벗겨내는것  
+flatmap은 한단계라도 취소 시 모든 과정이 취소
 
 
 parameter 에 => 를 넣음으로써 사용할때까지 평가하지 않는다.  
