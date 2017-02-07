@@ -19,3 +19,5 @@ flat 한다는 것은 .. list<list<K>> 에서 List<K> 만든것 처럼 Option<Op
 
 parameter 에 => 를 넣음으로써 사용할때까지 평가하지 않는다.  
 예:) orElse 나 getOrElse 에서 None 일때만.. 실제 사용할때만 사용하도록..
+
+type parameter: 자바의 generic 같음. 
