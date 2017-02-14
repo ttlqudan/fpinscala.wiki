@@ -16,3 +16,5 @@ case class 가 생성자에 있는 값을 가지고 toString getter setter 를 �
 위에 사용할때 평가하는 smart 생성자에 apply 를 붙여서 평가할때까지는 뒤에 apply 가 작동하지 않는다.
 
 예)자연수 100개 추출을 stream 으로 하는 경우 100 이후에는 평가되지 않음
+
+foldRight 의 경우 표준라이브러리와 책과 다름을 알아야한다. (예: exist .. 표준라이브러리는 왜 다른가??)
