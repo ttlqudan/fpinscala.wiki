@@ -1,0 +1,1 @@
+검사 라이브러리 : 검례 최소화 (minimization) + 전수 검례 (exhaustive test case generation)
