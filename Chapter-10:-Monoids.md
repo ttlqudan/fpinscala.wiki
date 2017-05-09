@@ -2,7 +2,9 @@
 
 모노이드 = 결합법칙 + 항등법칙 (op + zero)
 
+```
 trait Monoid[A] {  
     def op (a1:A, a2:A) : A  
     def zero: A  
 }  
+```
