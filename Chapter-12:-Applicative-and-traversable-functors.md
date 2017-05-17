@@ -1,0 +1,1 @@
+applicative : unit 과 map2 만을 기본수단으로 사용
