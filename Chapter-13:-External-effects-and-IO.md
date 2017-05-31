@@ -1,1 +1,3 @@
-IO monad : stack overflow 일이키는 재귀를 꼬리재귀로 바꾸는 방법
+기본적으로 부수효과를 일으키는 곳과 효과만을 일으키는 곳을 분리 시킨다.  
+
+IO monad : stack overflow 일이키는 재귀를 꼬리재귀로 바꾸는 방법 
