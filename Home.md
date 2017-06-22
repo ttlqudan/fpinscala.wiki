@@ -2,6 +2,8 @@ Welcome to the fpinscala wiki!
 
 ref: https://github.com/fpinscala/fpinscala/wiki
 
+ref (라스칼라 위키): https://github.com/kpug/fpis
+
 exercises: https://forums.manning.com/forums/functional-programming-in-scala
 https://www.scala-exercises.org/std_lib/asserts
 
